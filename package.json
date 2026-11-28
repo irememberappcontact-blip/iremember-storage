@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "prepare": "husky",
-    "generate-json": "node scripts/generate-manifest.js"
+    "generate-manifest": "node scripts/generate-manifest.js"
   },
   "repository": {
     "type": "git",
@@ -14,9 +14,6 @@
   },
   "keywords": [],
   "type": "commonjs",
-  "dependencies": {
-    "sharp": "^0.35.5"
-  },
   "devDependencies": {
     "husky": "^9.1.7"
   }

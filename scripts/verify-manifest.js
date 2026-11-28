@@ -47,7 +47,7 @@ async function verifyManifest() {
 
   if (currentManifest !== expectedManifest) {
     console.error(
-      'Manifest is out of date. Run "node scripts/generate-manifest.js" to update it.',
+      'Manifest is out of date. Run "npm run generate-manifest" to update it.',
     );
     process.exit(1);
   }
