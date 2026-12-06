@@ -20,7 +20,7 @@ npm install
 After editing the data, regenerate the manifest by running:
 
 ```sh
-npm run generate-json
+npm run generate-manifest
 ```
 
 The generator calculates SHA-256 hashes for the current files in `/data` and writes the result to `manifest.json`, keeping the manifest synchronized with the data. Run it whenever the data changes or the manifest needs to be updated.

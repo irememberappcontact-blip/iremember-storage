@@ -68,7 +68,7 @@
           }
         ],
         "photo": "https://irememberappcontact-blip.github.io/iremember-storage/images/22eb88fb-8276-47f7-9e4f-e5c0efdafd93/",
-        "points": [
+        "places": [
           {
             "id": "550e8400-e29b-41d4-a716-446655440201",
             "coordinates": {
@@ -79,7 +79,7 @@
               {
                 "id": "3a25aacc-2df2-45b6-86b4-cb9d6872bea5",
                 "related_place_id": "aa0e8400-e29b-41d4-a716-446655440206",
-                "geo-json": "routes/550e8400-e29b-41d4-a716-446655440201_aa0e8400-e29b-41d4-a716-446655440206.json",
+                "geo_json": "routes/550e8400-e29b-41d4-a716-446655440201_aa0e8400-e29b-41d4-a716-446655440206.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -331,7 +331,7 @@
               {
                 "id": "966d859d-4d91-41a3-8075-74e0b208ebff",
                 "related_place_id": "85a79667-83a4-405c-baa2-32d94a2b13ed",
-                "geo-json": "routes/85a79667-83a4-405c-baa2-32d94a2b13ed_880e8400-e29b-41d4-a716-446655440204.json",
+                "geo_json": "routes/85a79667-83a4-405c-baa2-32d94a2b13ed_880e8400-e29b-41d4-a716-446655440204.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -449,7 +449,7 @@
               {
                 "id": "b37206bb-e0ff-42ba-845d-e8cd964453eb",
                 "related_place_id": "7c189e5a-216d-4f1f-b2f1-b29bf420381e",
-                "geo-json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_990e8400-e29b-41d4-a716-446655440205.json",
+                "geo_json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_990e8400-e29b-41d4-a716-446655440205.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -564,7 +564,7 @@
               {
                 "id": "e3819056-a792-441f-9f27-ed937554ccf8",
                 "related_place_id": "550e8400-e29b-41d4-a716-446655440201",
-                "geo-json": "routes/550e8400-e29b-41d4-a716-446655440201_aa0e8400-e29b-41d4-a716-446655440206.json",
+                "geo_json": "routes/550e8400-e29b-41d4-a716-446655440201_aa0e8400-e29b-41d4-a716-446655440206.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -939,7 +939,7 @@
               {
                 "id": "02e83ef8-3682-45f0-836c-83ad9d423b67",
                 "related_place_id": "2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -970,7 +970,7 @@
               {
                 "id": "eb4422f6-4dc2-4aa9-8618-1867b9f4ab97",
                 "related_place_id": "7c189e5a-216d-4f1f-b2f1-b29bf420381e",
-                "geo-json": "routes/4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
+                "geo_json": "routes/4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -1151,7 +1151,7 @@
               {
                 "id": "1dd667d6-897d-4d97-ba65-b97d69bb7fa7",
                 "related_place_id": "2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -1182,7 +1182,7 @@
               {
                 "id": "99a98bbe-e325-4647-a012-ff9c8be7a598",
                 "related_place_id": "7c189e5a-216d-4f1f-b2f1-b29bf420381e",
-                "geo-json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
+                "geo_json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -1702,7 +1702,7 @@
               {
                 "id": "d0f69eda-5157-4db4-aedc-37f2396f79a0",
                 "related_place_id": "e86b732d-a0ac-4d37-86b3-6ea7258c9d6d",
-                "geo-json": "routes/d7ef6cb5-7c79-4fcb-8ce2-0a0a737a5ef1_e86b732d-a0ac-4d37-86b3-6ea7258c9d6d.json",
+                "geo_json": "routes/d7ef6cb5-7c79-4fcb-8ce2-0a0a737a5ef1_e86b732d-a0ac-4d37-86b3-6ea7258c9d6d.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -1965,7 +1965,7 @@
               {
                 "id": "aa6c1252-0438-4880-aeb0-d083b069f9dc",
                 "related_place_id": "880e8400-e29b-41d4-a716-446655440204",
-                "geo-json": "routes/85a79667-83a4-405c-baa2-32d94a2b13ed_880e8400-e29b-41d4-a716-446655440204.json",
+                "geo_json": "routes/85a79667-83a4-405c-baa2-32d94a2b13ed_880e8400-e29b-41d4-a716-446655440204.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2166,7 +2166,7 @@
               {
                 "id": "7b05d02a-504a-4a5f-b7b5-4b7f8ee3b1ea",
                 "related_place_id": "d7ef6cb5-7c79-4fcb-8ce2-0a0a737a5ef1",
-                "geo-json": "routes/d7ef6cb5-7c79-4fcb-8ce2-0a0a737a5ef1_e86b732d-a0ac-4d37-86b3-6ea7258c9d6d.json",
+                "geo_json": "routes/d7ef6cb5-7c79-4fcb-8ce2-0a0a737a5ef1_e86b732d-a0ac-4d37-86b3-6ea7258c9d6d.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2364,7 +2364,7 @@
               {
                 "id": "18349f50-59a9-4425-bb72-df367975deb1",
                 "related_place_id": "2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_6ff14ed0-d4d8-46cb-9d6d-d0a7767e463a.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_6ff14ed0-d4d8-46cb-9d6d-d0a7767e463a.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2486,7 +2486,7 @@
               {
                 "id": "09d6e63e-0402-4b55-b9e8-d6d5a2b51f67",
                 "related_place_id": "2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_41f753f5-38c2-4c9d-9d91-e98034f7708f.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_41f753f5-38c2-4c9d-9d91-e98034f7708f.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2676,7 +2676,7 @@
               {
                 "id": "044310d1-8519-40ad-b84c-71f5f644ae95",
                 "related_place_id": "7c189e5a-216d-4f1f-b2f1-b29bf420381e",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2707,7 +2707,7 @@
               {
                 "id": "40111f37-11f6-455f-b801-bd3a409a82f1",
                 "related_place_id": "4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2738,7 +2738,7 @@
               {
                 "id": "e9b30888-d175-4833-97d7-7e28c85b2d3a",
                 "related_place_id": "f6d2e9a1-f487-4dd4-9783-f79d6d730d7f",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2769,7 +2769,7 @@
               {
                 "id": "3457a1d6-d788-4c77-82e7-2da831482945",
                 "related_place_id": "6ff14ed0-d4d8-46cb-9d6d-d0a7767e463a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_6ff14ed0-d4d8-46cb-9d6d-d0a7767e463a.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_6ff14ed0-d4d8-46cb-9d6d-d0a7767e463a.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -2800,7 +2800,7 @@
               {
                 "id": "024be970-6611-4f59-a37a-b2498d276593",
                 "related_place_id": "41f753f5-38c2-4c9d-9d91-e98034f7708f",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_41f753f5-38c2-4c9d-9d91-e98034f7708f.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_41f753f5-38c2-4c9d-9d91-e98034f7708f.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -3011,7 +3011,7 @@
               {
                 "id": "56c8fb23-c634-44b1-9977-c0b29ebcd1f8",
                 "related_place_id": "2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a",
-                "geo-json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
+                "geo_json": "routes/2ec9d7d7-5d0e-4c85-bf20-9ff8d428720a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -3042,7 +3042,7 @@
               {
                 "id": "1cb41096-f838-4c23-966c-53cfebe82b69",
                 "related_place_id": "4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a",
-                "geo-json": "routes/4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
+                "geo_json": "routes/4f0d3d32-47df-4ff3-8d8f-0d02b76c0d3a_7c189e5a-216d-4f1f-b2f1-b29bf420381e.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -3073,7 +3073,7 @@
               {
                 "id": "2e6972ee-6181-475a-b45e-a39229a4e7f2",
                 "related_place_id": "f6d2e9a1-f487-4dd4-9783-f79d6d730d7f",
-                "geo-json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
+                "geo_json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_f6d2e9a1-f487-4dd4-9783-f79d6d730d7f.json",
                 "translations": [
                   {
                     "lang_code": "pl",
@@ -3104,7 +3104,7 @@
               {
                 "id": "56fc44c5-137e-43c5-bbdc-012d5c5b4489",
                 "related_place_id": "990e8400-e29b-41d4-a716-446655440205",
-                "geo-json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_990e8400-e29b-41d4-a716-446655440205.json",
+                "geo_json": "routes/7c189e5a-216d-4f1f-b2f1-b29bf420381e_990e8400-e29b-41d4-a716-446655440205.json",
                 "translations": [
                   {
                     "lang_code": "pl",
