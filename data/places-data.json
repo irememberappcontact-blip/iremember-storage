@@ -1,6 +1,12 @@
 [
   {
     "id": "poland",
+    "bounds": [
+      14.0696389,
+      49.0020468,
+      24.145783,
+      55.03605
+    ],
     "translations": [
       {
         "lang_code": "pl",
@@ -31,10 +37,12 @@
       {
         "id": "poznan",
         "polygon": "polygons/poznan-lubon-kiekrz.json",
-        "coordinates": {
-          "lat": 52.4064,
-          "lng": 16.9252
-        },
+        "bounds": [
+          16.7315878,
+          52.2919238,
+          17.0717065,
+          52.5093282
+        ],
         "translations": [
           {
             "lang_code": "pl",
